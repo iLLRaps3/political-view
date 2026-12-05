@@ -1,0 +1,6 @@
+{
+  "name": "CivicLedger",
+  "description": "A plain-English public index of politicians, their recorded legislative and executive decisions, and what voting for them means for everyday life.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

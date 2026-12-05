@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="108" fill="#1E3A8A" />
+  <rect x="24" y="24" width="464" height="464" rx="88" fill="none" stroke="#FBF9F5" stroke-opacity="0.18" stroke-width="4" />
+  <!-- Classical CivicLedger Architectural Columns & Ledger Crest -->
+  <g fill="#FBF9F5">
+    <!-- Pediment Roof -->
+    <polygon points="256,104 112,178 400,178" />
+    <!-- Entablature / Ledger Beam -->
+    <rect x="122" y="188" width="268" height="22" rx="4" />
+    <!-- Gold Civic Rule Accent -->
+    <rect x="136" y="216" width="240" height="8" rx="3" fill="#F59E0B" />
+    <!-- Three Pillars -->
+    <rect x="150" y="236" width="38" height="122" rx="4" />
+    <rect x="237" y="236" width="38" height="122" rx="4" />
+    <rect x="324" y="236" width="38" height="122" rx="4" />
+    <!-- Base Plinth -->
+    <rect x="126" y="368" width="260" height="20" rx="4" />
+    <rect x="108" y="396" width="296" height="22" rx="5" />
+  </g>
+</svg>

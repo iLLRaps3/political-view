@@ -1,0 +1,297 @@
+import { Decision } from '../types/politics';
+
+export const DECISIONS: Decision[] = [
+  {
+    id: 'fra-2023',
+    title: 'Fiscal Responsibility Act of 2023',
+    identifier: 'H.R. 3746',
+    date: 'June 3, 2023',
+    year: 2023,
+    level: 'Federal',
+    topic: 'Economy & Taxes',
+    outcome: 'Enacted into Law',
+    rollCallTally: 'Senate 63–36 · House 314–117',
+    plainEnglishSummary:
+      'Suspended the federal debt limit until January 2025, capped non-defense discretionary spending for two years, clawed back unspent COVID-19 funds, expanded SNAP food-aid work requirements up to age 54, and sped up federal energy permitting.',
+    everydayImpact:
+      'Prevented a federal debt default that economists warned could spike mortgage and credit card rates, while ending the pandemic pause on federal student loan payments and tightening eligibility rules for some food-assistance recipients.',
+    sourceLabel: 'Congress.gov (118th Congress, Public Law 118-5)',
+    sourceUrl: 'https://www.congress.gov/bill/118th-congress/house-bill/3746',
+  },
+  {
+    id: 'ira-2022',
+    title: 'Inflation Reduction Act of 2022',
+    identifier: 'H.R. 5376',
+    date: 'August 16, 2022',
+    year: 2022,
+    level: 'Federal',
+    topic: 'Climate & Energy',
+    outcome: 'Enacted into Law',
+    rollCallTally: 'Senate 51–50 (VP tie-breaker) · House 220–207',
+    plainEnglishSummary:
+      'Authorized Medicare to negotiate prices on select high-cost prescription drugs, capped Medicare insulin at $35/month, extended ACA health insurance subsidies, created a 15% corporate minimum tax, and funded $369B in clean-energy tax credits.',
+    everydayImpact:
+      'Lowered out-of-pocket insulin and Part D drug caps for seniors on Medicare, offered household tax credits for electric vehicles, heat pumps, and solar panels, and increased IRS enforcement on high earners and large corporations.',
+    sourceLabel: 'Congress.gov (117th Congress, Public Law 117-169)',
+    sourceUrl: 'https://www.congress.gov/bill/117th-congress/house-bill/5376',
+  },
+  {
+    id: 'chips-2022',
+    title: 'CHIPS and Science Act',
+    identifier: 'H.R. 4346',
+    date: 'August 9, 2022',
+    year: 2022,
+    level: 'Federal',
+    topic: 'Tech & Governance',
+    outcome: 'Enacted into Law',
+    rollCallTally: 'Senate 64–33 · House 243–187',
+    plainEnglishSummary:
+      'Provided $52.7 billion in grants and manufacturing incentives plus a 25% investment tax credit to build semiconductor chip factories inside the United States, alongside $200B authorized for scientific R&D.',
+    everydayImpact:
+      'Financed domestic chip fabrication hubs in states like Ohio, Arizona, and New York to reduce reliance on overseas supply chains for cars, phones, and medical devices, though critics questioned corporate subsidy guardrails.',
+    sourceLabel: 'Congress.gov (117th Congress, Public Law 117-167)',
+    sourceUrl: 'https://www.congress.gov/bill/117th-congress/house-bill/4346',
+  },
+  {
+    id: 'pact-2022',
+    title: 'Honoring Our PACT Act of 2022',
+    identifier: 'S. 3373',
+    date: 'August 10, 2022',
+    year: 2022,
+    level: 'Federal',
+    topic: 'Healthcare',
+    outcome: 'Enacted into Law',
+    rollCallTally: 'Senate 86–11 · House 342–88',
+    plainEnglishSummary:
+      'Expanded VA healthcare eligibility and disability compensation for millions of post-9/11 and Vietnam-era veterans exposed to toxic burn pits, Agent Orange, and radiation without requiring them to prove direct service causation.',
+    everydayImpact:
+      'Made over 20 respiratory illnesses and cancers presumptively eligible for VA care and monthly benefits for veterans and surviving family members, increasing long-term mandatory federal VA spending.',
+    sourceLabel: 'Congress.gov (117th Congress, Public Law 117-168)',
+    sourceUrl: 'https://www.congress.gov/bill/117th-congress/senate-bill/3373',
+  },
+  {
+    id: 'rma-2022',
+    title: 'Respect for Marriage Act',
+    identifier: 'H.R. 8404',
+    date: 'December 13, 2022',
+    year: 2022,
+    level: 'Federal',
+    topic: 'Civil Rights & Judiciary',
+    outcome: 'Enacted into Law',
+    rollCallTally: 'Senate 61–36 · House 258–169',
+    plainEnglishSummary:
+      'Repealed the 1996 Defense of Marriage Act and required the federal government and all U.S. states to recognize valid same-sex and interracial marriages performed in any state, while stating religious nonprofits do not have to solemnize marriages.',
+    everydayImpact:
+      'Guaranteed federal tax, Social Security, and spousal benefits for legally married same-sex and interracial couples across state lines, even if future court rulings revisit constitutional marriage precedents.',
+    sourceLabel: 'Congress.gov (117th Congress, Public Law 117-228)',
+    sourceUrl: 'https://www.congress.gov/bill/117th-congress/house-bill/8404',
+  },
+  {
+    id: 'bsca-2022',
+    title: 'Bipartisan Safer Communities Act',
+    identifier: 'S. 2938',
+    date: 'June 25, 2022',
+    year: 2022,
+    level: 'Federal',
+    topic: 'Civil Rights & Judiciary',
+    outcome: 'Enacted into Law',
+    rollCallTally: 'Senate 65–33 · House 234–193',
+    plainEnglishSummary:
+      'Funded state mental-health clinics and school safety programs, enhanced background checks for gun buyers under age 21, narrowed the dating-partner domestic violence firearm loophole, and funded state crisis-intervention programs.',
+    everydayImpact:
+      'Expanded youth behavioral-health resources in schools and added a juvenile-record review period for 18-to-20-year-old firearm buyers, while prompting debate over Second Amendment due-process boundaries.',
+    sourceLabel: 'Congress.gov (117th Congress, Public Law 117-159)',
+    sourceUrl: 'https://www.congress.gov/bill/117th-congress/senate-bill/2938',
+  },
+  {
+    id: 'iija-2021',
+    title: 'Infrastructure Investment and Jobs Act',
+    identifier: 'H.R. 3684',
+    date: 'November 15, 2021',
+    year: 2021,
+    level: 'Federal',
+    topic: 'Cost of Living & Housing',
+    outcome: 'Enacted into Law',
+    rollCallTally: 'Senate 69–30 · House 228–206',
+    plainEnglishSummary:
+      'Authorized $1.2 trillion in federal spending ($550B in new funding) for roads, bridges, passenger rail, public transit, lead-pipe replacement, electrical grid upgrades, and rural high-speed internet.',
+    everydayImpact:
+      'Directed multi-year grants to states to repair local bridges, replace toxic water service lines, and expand broadband access in rural and low-income neighborhoods.',
+    sourceLabel: 'Congress.gov (117th Congress, Public Law 117-58)',
+    sourceUrl: 'https://www.congress.gov/bill/117th-congress/house-bill/3684',
+  },
+  {
+    id: 'cares-2020',
+    title: 'CARES Act (COVID-19 Relief)',
+    identifier: 'H.R. 748',
+    date: 'March 27, 2020',
+    year: 2020,
+    level: 'Federal',
+    topic: 'Economy & Taxes',
+    outcome: 'Enacted into Law',
+    rollCallTally: 'Senate 96–0 · House Voice Vote',
+    plainEnglishSummary:
+      'Provided $2.2 trillion in emergency pandemic relief including direct $1,200 stimulus checks, expanded unemployment benefits, forgivable Paycheck Protection Program (PPP) small-business loans, and hospital funding.',
+    everydayImpact:
+      'Delivered immediate household cash relief and paused federal student-loan payments during pandemic lockdowns, while substantially expanding the federal budget deficit.',
+    sourceLabel: 'Congress.gov (116th Congress, Public Law 116-136)',
+    sourceUrl: 'https://www.congress.gov/bill/116th-congress/house-bill/748',
+  },
+  {
+    id: 'first-step-2018',
+    title: 'First Step Act (Criminal Justice Reform)',
+    identifier: 'S. 756',
+    date: 'December 21, 2018',
+    year: 2018,
+    level: 'Federal',
+    topic: 'Civil Rights & Judiciary',
+    outcome: 'Enacted into Law',
+    rollCallTally: 'Senate 87–12 · House 358–36',
+    plainEnglishSummary:
+      'Reduced certain mandatory-minimum federal drug sentences, expanded early-release credits for incarcerated people completing job training, and made the Fair Sentencing Act retroactive.',
+    everydayImpact:
+      'Allowed thousands of federal inmates to earn reduced sentences through rehabilitation programs and gave judges greater discretion on non-violent drug offenses.',
+    sourceLabel: 'Congress.gov (115th Congress, Public Law 115-391)',
+    sourceUrl: 'https://www.congress.gov/bill/115th-congress/senate-bill/756',
+  },
+  {
+    id: 'tcja-2017',
+    title: 'Tax Cuts and Jobs Act of 2017',
+    identifier: 'H.R. 1',
+    date: 'December 22, 2017',
+    year: 2017,
+    level: 'Federal',
+    topic: 'Economy & Taxes',
+    outcome: 'Enacted into Law',
+    rollCallTally: 'Senate 51–48 · House 224–201',
+    plainEnglishSummary:
+      'Cut the corporate income tax rate permanently from 35% to 21%, lowered individual income tax brackets through 2025, nearly doubled the standard deduction, and capped state and local tax (SALT) deductions at $10,000.',
+    everydayImpact:
+      'Reduced federal income tax bills for most households and corporations in the short term while capping SALT deductions in high-tax states and adding an estimated $1.5 trillion to the federal deficit over ten years per CBO.',
+    sourceLabel: 'Congress.gov (115th Congress, Public Law 115-97)',
+    sourceUrl: 'https://www.congress.gov/bill/115th-congress/house-bill/1',
+  },
+  {
+    id: 'fl-sb300-2023',
+    title: 'Florida Heartbeat Protection Act',
+    identifier: 'FL SB 300',
+    date: 'April 13, 2023',
+    year: 2023,
+    level: 'State',
+    topic: 'Healthcare',
+    outcome: 'Enacted in Florida',
+    rollCallTally: 'FL Senate 26–13 · FL House 70–40',
+    plainEnglishSummary:
+      'Prohibited most abortions in Florida after six weeks of gestation, with exceptions up to 15 weeks for documented rape, incest, or human trafficking, and exceptions to save the pregnant patient’s life; restricted telehealth abortion prescriptions.',
+    everydayImpact:
+      'Reshaped reproductive healthcare access across Florida and neighboring Southeastern states, requiring patients seeking care after six weeks to travel out of state unless meeting statutory exceptions.',
+    sourceLabel: 'Florida Senate Official Bill Archive (SB 300)',
+    sourceUrl: 'https://www.flsenate.gov/Session/Bill/2023/300',
+  },
+  {
+    id: 'ca-sb976-2024',
+    title: 'California Protecting Our Kids from Social Media Addiction Act',
+    identifier: 'CA SB 976',
+    date: 'September 20, 2024',
+    year: 2024,
+    level: 'State',
+    topic: 'Tech & Governance',
+    outcome: 'Enacted in California',
+    rollCallTally: 'CA Legislature Bipartisan Passage',
+    plainEnglishSummary:
+      'Barred social media platforms from serving algorithmic "addictive feeds" to users under 18 without verifiable parental consent and restricted overnight and school-hour push notifications to minors.',
+    everydayImpact:
+      'Changed default social media feed and notification behavior for California teens and families, though tech industry groups challenged portions on First Amendment grounds.',
+    sourceLabel: 'Office of the Governor of California / CA LegInfo',
+    sourceUrl: 'https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB976',
+  },
+  {
+    id: 'mi-sb4-2023',
+    title: 'Michigan Elliott-Larsen Civil Rights Expansion',
+    identifier: 'MI SB 4',
+    date: 'March 16, 2023',
+    year: 2023,
+    level: 'State',
+    topic: 'Civil Rights & Judiciary',
+    outcome: 'Enacted in Michigan',
+    rollCallTally: 'MI Senate 23–15 · MI House 64–45',
+    plainEnglishSummary:
+      'Amended Michigan’s 1976 Elliott-Larsen Civil Rights Act to explicitly prohibit discrimination in employment, housing, education, and public accommodations based on sexual orientation and gender identity or expression.',
+    everydayImpact:
+      'Gave LGBTQ+ residents in Michigan explicit statutory recourse in housing leases, workplace hiring, and public services.',
+    sourceLabel: 'Michigan Legislature Official Archive (PA 6 of 2023)',
+    sourceUrl: 'https://www.legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0004',
+  },
+  {
+    id: 'tx-sb7-2023',
+    title: 'Texas Private Employer COVID-19 Vaccine Mandate Ban',
+    identifier: 'TX SB 7',
+    date: 'November 10, 2023',
+    year: 2023,
+    level: 'State',
+    topic: 'Healthcare',
+    outcome: 'Enacted in Texas',
+    rollCallTally: 'TX Senate 20–11 · TX House 91–54',
+    plainEnglishSummary:
+      'Prohibited private employers in Texas from adopting or enforcing COVID-19 vaccine mandates as a condition of employment or contracting, establishing administrative fines for violations.',
+    everydayImpact:
+      'Prevented Texas businesses from requiring COVID-19 immunization for workers or job applicants while leaving safety mask/testing rules subject to existing medical exemptions.',
+    sourceLabel: 'Texas Legislature Online (88th Legislature, 3rd Called Session)',
+    sourceUrl: 'https://capitol.texas.gov/BillLookup/History.aspx?LegSess=883&Bill=SB7',
+  },
+  {
+    id: 'il-sb208-2023',
+    title: 'Illinois Paid Leave for All Workers Act',
+    identifier: 'IL SB 208',
+    date: 'March 13, 2023',
+    year: 2023,
+    level: 'State',
+    topic: 'Cost of Living & Housing',
+    outcome: 'Enacted in Illinois',
+    rollCallTally: 'IL Senate 41–11 · IL House 74–41',
+    plainEnglishSummary:
+      'Required nearly all Illinois employers to provide workers with up to 40 hours of paid leave per year that can be taken for any reason without needing to give documentation.',
+    everydayImpact:
+      'Expanded guaranteed paid time off to roughly 1.5 million hourly, part-time, and service workers in Illinois starting January 2024, while adding compliance rules for small businesses.',
+    sourceLabel: 'Illinois General Assembly Public Act 102-1143',
+    sourceUrl: 'https://www.ilga.gov/legislation/billstatus.asp?DocNum=208&GAID=16&GA=102&DocTypeID=SB',
+  },
+  {
+    id: 'ga-sb233-2024',
+    title: 'Georgia Promise Scholarship Act (School Vouchers)',
+    identifier: 'GA SB 233',
+    date: 'April 23, 2024',
+    year: 2024,
+    level: 'State',
+    topic: 'Economy & Taxes',
+    outcome: 'Enacted in Georgia',
+    rollCallTally: 'GA Senate 33–21 · GA House 91–82',
+    plainEnglishSummary:
+      'Created state-funded education savings accounts providing $6,500 per student annually for private school tuition, tutoring, or homeschooling expenses for families zoned in lower-performing public schools.',
+    everydayImpact:
+      'Gave eligible Georgia families state funds toward private or homeschooling costs while sparking debate over funding impacts on rural and public school districts.',
+    sourceLabel: 'Georgia General Assembly (SB 233, 2024)',
+    sourceUrl: 'https://www.legis.ga.gov/legislation/64359',
+  },
+  {
+    id: 'pa-permit-2023',
+    title: 'Pennsylvania Permitting Reform & Corporate Tax Schedule',
+    identifier: 'PA Act 34 / Fiscal Code',
+    date: 'December 13, 2023',
+    year: 2023,
+    level: 'State',
+    topic: 'Economy & Taxes',
+    outcome: 'Enacted in Pennsylvania',
+    rollCallTally: 'Bipartisan Divided-Legislature Budget Compromise',
+    plainEnglishSummary:
+      'Established strict state agency permitting review deadlines with automatic fee refunds for delays, alongside multi-year reductions to Pennsylvania’s Corporate Net Income Tax and expanded childcare tax credits.',
+    everydayImpact:
+      'Sped up state environmental and business license approvals and lowered household childcare tax burdens in a divided state government.',
+    sourceLabel: 'Pennsylvania Governor’s Office / PA General Assembly',
+    sourceUrl: 'https://www.pa.gov/',
+  },
+];
+
+export const DECISIONS_BY_ID: Record<string, Decision> = Object.fromEntries(
+  DECISIONS.map((d) => [d.id, d]),
+);
